@@ -4,6 +4,7 @@
 - [Using the app](using-the-app.md): home screen, playing a puzzle, hints, daily puzzles, history, sharing, settings
 - [The puzzles](puzzles/README.md): rules and tips for each puzzle
 - [FAQ](faq.md)
+- [Privacy policy](privacy.html): the app collects nothing
 
 ## Installing
 
