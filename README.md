@@ -2,7 +2,7 @@
 
 # Brain Teasers
 
-**Logic puzzles for Android, generated on your phone, each with exactly one solution, and hints that teach you how to solve them.**
+**Logic puzzles for Android, iPhone and the web, generated on your device, each with exactly one solution, and hints that teach you how to solve them.**
 
 <p>
 <img src="docs/images/home.png" width="240" alt="Home screen">
@@ -18,7 +18,13 @@ difficulties, with a daily puzzle everyone shares, streaks, best times and share
 - **[The puzzles](docs/puzzles/README.md)**: rules, controls and tips for each one
 - **[FAQ](docs/faq.md)**
 
-## Download
+## Play on iPhone, iPad or a computer
+
+Open **[brainteasers-web.netlify.app](https://brainteasers-web.netlify.app)** in a current browser (Safari 18.2+, Chrome or Edge 119+, Firefox 120+) and play.
+On an iPhone or iPad you can install it like an app: open the link in **Safari**, tap **Share**, then
+**Add to Home Screen**. Step-by-step directions are in [Playing on iPhone and the web](docs/README.md#web).
+
+## Download for Android
 
 Get the `.apk` from the **[latest release](https://github.com/eric256/BrainTeasers-releases/releases/latest)**
 on your Android phone (Android 8.0 or newer) and open it. Step-by-step directions are in
@@ -36,8 +42,10 @@ key, so updates can only come from the same publisher. You can check a download 
 
 ## Privacy
 
-No accounts, ads or analytics. Your history, streaks and settings stay on your phone. The only network
-access is checking this page for updates and downloading them.
+No ads or analytics. Your history, streaks and settings stay on your device. The Android app's only
+network access is checking this page for updates and downloading them. The web version can optionally
+sign in (with Google or an email link) to sync your solves, unfinished puzzles and settings between
+devices; you can delete that account and its data any time from **Profile → Delete account**.
 
 ## Open-source software
 
