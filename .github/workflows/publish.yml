@@ -2,6 +2,8 @@
 # Each folder holds the signed APK (BrainTeasers-X.Y.Z.apk) and notes.md (the release notes).
 # The app's updater reads the latest release, so notes must end with "SHA-256: <apk checksum>";
 # this workflow adds that line if it's missing and stops if it doesn't match the APK.
+# A folder whose version has a suffix (releases/v1.18.0-dev.1/) is a test build: it is published as a
+# pre-release and never marked latest, so the app's updater (which reads /releases/latest) ignores it.
 name: Publish releases
 
 on:
@@ -52,10 +54,17 @@ jobs:
             else
               printf '\nSHA-256: %s\n' "$sha" >> "$body"
             fi
-            echo "Publishing $tag ($apk, sha256 $sha)"
+            if [[ "$tag" == *-* ]]; then
+              kind=(--prerelease --latest=false)
+              title="Brain Teasers ${tag#v} (test build)"
+            else
+              kind=(--latest)
+              title="Brain Teasers ${tag#v}"
+            fi
+            echo "Publishing $tag ($apk, sha256 $sha) ${kind[*]}"
             gh release create "$tag" "$apk" \
-              --title "Brain Teasers ${tag#v}" \
+              --title "$title" \
               --notes-file "$body" \
               --target "$GITHUB_SHA" \
-              --latest
+              "${kind[@]}"
           done
