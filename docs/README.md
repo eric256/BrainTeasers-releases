@@ -4,7 +4,7 @@
 - [Using the app](using-the-app.md): home screen, playing a puzzle, hints, daily puzzles, history, sharing, settings
 - [The puzzles](puzzles/README.md): rules and tips for each puzzle
 - [FAQ](faq.md)
-- [Privacy policy](privacy.html) · [Terms of service](terms.html)
+- [Privacy policy](https://brainteasers.litefoote.com/privacy) · [Terms of service](https://brainteasers.litefoote.com/terms) · [Delete your account](https://brainteasers.litefoote.com/delete-account)
 
 ## Installing
 
