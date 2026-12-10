@@ -36,12 +36,12 @@ Your history, streaks and settings are kept when you update.
 ## <a id="web"></a>Playing on iPhone and the web
 
 Brain Teasers also runs in a web browser, so you can play on an iPhone, iPad or computer:
-**[brainteasers-web.netlify.app](https://brainteasers-web.netlify.app)**. It has the same puzzles,
+**[brainteasers.litefoote.com](https://brainteasers.litefoote.com)**. It has the same puzzles,
 daily puzzle, hints and themes as the Android app.
 
 **Install it on an iPhone or iPad** (iOS 18.2 or newer):
 
-1. Open [brainteasers-web.netlify.app](https://brainteasers-web.netlify.app) in **Safari**.
+1. Open [brainteasers.litefoote.com](https://brainteasers.litefoote.com) in **Safari**.
 2. Tap the **Share** button (the square with an arrow pointing up) at the bottom of the screen
    (at the top on iPad).
 3. Scroll down and tap **Add to Home Screen**, then **Add**.

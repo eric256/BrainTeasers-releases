@@ -10,9 +10,9 @@
 <img src="docs/images/menu.png" width="240" alt="A puzzle's menu">
 </p>
 
-Panda Pairs, Sudoku, Star Battle, Sun & Moon, Slitherlink, Trail, Minesweeper, Light Up, Link Up,
-Bridges, Rectangles, Towers, Islands, Pearls, Pipes, and hexagonal versions of Islands, Minesweeper, Link Up, Trail and Bridges. Every puzzle comes in several board sizes and
-difficulties, with a daily puzzle everyone shares, streaks, best times and shareable puzzle codes.
+Panda Pairs, Sudoku, Star Battle, Sun & Moon, Trail, Minesweeper, Light Up, Link Up, Bridges, Rectangles,
+Islands, Pipes, and hexagonal versions of Islands, Minesweeper, Link Up, Trail and Bridges. Every puzzle comes in several board sizes and
+difficulties, with Easy, Medium and Hard daily puzzles everyone shares, streaks, best times and shareable puzzle codes.
 
 - **[User guide](docs/README.md)**: install, play, hints, daily puzzles, sharing and settings
 - **[The puzzles](docs/puzzles/README.md)**: rules, controls and tips for each one
@@ -20,7 +20,7 @@ difficulties, with a daily puzzle everyone shares, streaks, best times and share
 
 ## Play on iPhone, iPad or a computer
 
-Open **[brainteasers-web.netlify.app](https://brainteasers-web.netlify.app)** in a current browser (Safari 18.2+, Chrome or Edge 119+, Firefox 120+) and play.
+Open **[brainteasers.litefoote.com](https://brainteasers.litefoote.com)** in a current browser (Safari 18.2+, Chrome or Edge 119+, Firefox 120+) and play.
 On an iPhone or iPad you can install it like an app: open the link in **Safari**, tap **Share**, then
 **Add to Home Screen**. Step-by-step directions are in [Playing on iPhone and the web](docs/README.md#web).
 

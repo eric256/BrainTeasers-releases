@@ -14,7 +14,7 @@ Tap a square, then tap a number to fill it. Only the numbers not already in that
 
 ## Sizes and difficulty
 
-Board sizes: 9×9. Difficulty: Easy, Medium, Hard. The daily puzzle is small and easy early in the week and bigger and harder at the weekend.
+Board sizes: 9×9. Difficulty: Easy, Medium, Hard. The daily puzzle is small and easy early in the week and bigger and harder on weekends.
 
 ## Learn to play
 

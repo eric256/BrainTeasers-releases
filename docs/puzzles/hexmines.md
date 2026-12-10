@@ -16,7 +16,7 @@ Hints name a cell by its place in its row and the row number (shown at the left 
 
 ## Sizes and difficulty
 
-Board sizes: Side 5, Side 6, Side 8, Side 10, Side 13. Difficulty: Easy, Medium, Hard. The daily puzzle is small and easy early in the week and bigger and harder at the weekend.
+Board sizes: Side 5, Side 6, Side 8, Side 10, Side 13. Difficulty: Easy, Medium, Hard. The daily puzzle is small and easy early in the week and bigger and harder on weekends.
 
 ## Learn to play
 

@@ -18,6 +18,10 @@ Update the app (profile button → **Check for updates**); the puzzle needs the 
 They were retired in version 1.9.0 to make room for Towers, Islands and Pearls. Your history for them is
 still saved on your phone, and their old codes explain that they're gone.
 
+**What happened to Loop, Pearls and Towers?**
+They were retired in version 1.32.0. Your solves and streaks still count, unfinished ones stay under
+Continue, and links to them that friends sent you still open.
+
 **Do hints affect my best times?**
 A puzzle solved with hints is marked "with hints" and doesn't set a best time. It still counts for your
 streak.
