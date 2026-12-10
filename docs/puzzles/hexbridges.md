@@ -20,7 +20,7 @@ Hints name an island by its place in its row and the row number (shown at the le
 
 ## Sizes and difficulty
 
-Board sizes: Side 4, Side 5, Side 6, Side 7. Difficulty: Easy, Medium, Hard. The daily puzzle is small and easy early in the week and bigger and harder at the weekend.
+Board sizes: Side 4, Side 5, Side 6, Side 7. Difficulty: Easy, Medium, Hard. The daily puzzle is small and easy early in the week and bigger and harder on weekends.
 
 ## Learn to play
 

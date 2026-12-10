@@ -14,7 +14,7 @@ Tap a square once to mark it as empty (a dot), again for a star, and once more t
 
 ## Sizes and difficulty
 
-Board sizes: 5×5, 6×6, 8×8, 10×10. Difficulty: Easy, Medium, Hard. The daily puzzle is small and easy early in the week and bigger and harder at the weekend.
+Board sizes: 5×5, 6×6, 8×8, 10×10. Difficulty: Easy, Medium, Hard. The daily puzzle is small and easy early in the week and bigger and harder on weekends.
 
 ## Learn to play
 
