@@ -1,5 +1,6 @@
 # Publishes a GitHub release for every releases/vX.Y.Z/ folder that doesn't have one yet.
-# Each folder holds the signed APK (BrainTeasers-X.Y.Z.apk) and notes.md (the release notes).
+# Each folder holds the signed APK (BrainTeasers-X.Y.Z.apk), notes.md (the release notes) and, from 1.42 on,
+# release-notes-X.Y.Z.txt (the same notes as plain text), which is attached to the release next to the APK.
 # The app's updater reads the latest release, so notes must end with "SHA-256: <apk checksum>";
 # this workflow adds that line if it's missing and stops if it doesn't match the APK.
 # A folder whose version has a suffix (releases/v1.18.0-dev.1/) is a test build: it is published as a
@@ -61,8 +62,9 @@ jobs:
               kind=(--latest)
               title="Brain Teasers ${tag#v}"
             fi
-            echo "Publishing $tag ($apk, sha256 $sha) ${kind[*]}"
-            gh release create "$tag" "$apk" \
+            txts=("$dir"*.txt)
+            echo "Publishing $tag ($apk ${txts[*]}, sha256 $sha) ${kind[*]}"
+            gh release create "$tag" "$apk" "${txts[@]}" \
               --title "$title" \
               --notes-file "$body" \
               --target "$GITHUB_SHA" \
